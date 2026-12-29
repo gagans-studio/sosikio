@@ -67,7 +67,7 @@ export function HrHeader() {
     >
       <div className="hr-container flex h-16 items-center justify-between gap-6">
         <div className="flex min-w-0 items-center gap-3">
-          <Link href="/hr" className="flex shrink-0 items-center" aria-label="probe トップへ">
+          <Link href="/probe" className="flex shrink-0 items-center" aria-label="probe トップへ">
             <Image
               src="/hr/probe/logo-probe.webp"
               alt="probe"

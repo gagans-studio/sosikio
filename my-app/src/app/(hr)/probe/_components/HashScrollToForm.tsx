@@ -13,7 +13,7 @@ export function HashScrollToForm() {
   useEffect(() => {
     const run = () => {
       const raw = window.location.hash
-      // /hr# （空のハッシュ）のときは従来どおりフォームへ
+      // /probe# （空のハッシュ）のときは従来どおりフォームへ
       if (raw === '#') {
         requestAnimationFrame(() => {
           requestAnimationFrame(() => scrollToTarget(FORM_ID))

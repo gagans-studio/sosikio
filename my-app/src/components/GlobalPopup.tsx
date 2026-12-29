@@ -113,7 +113,7 @@ export function GlobalPopup() {
                 </div>
 
                 <Link
-                  href="/hr"
+                  href="/probe"
                   onClick={goToLp}
                   data-track-cta="global_popup_hr_link"
                   className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-[#d7145b] px-6 py-3.5 text-base font-bold text-white shadow-[0_8px_20px_-6px_rgba(215,20,91,0.4)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#b00f49] active:translate-y-0 sm:text-lg"
@@ -140,7 +140,7 @@ export function GlobalPopup() {
             className="fixed right-4 bottom-4 z-50 sm:right-6 sm:bottom-6"
           >
             <Link
-              href="/hr"
+              href="/probe"
               data-track-cta="global_popup_hr_pill"
               className="flex items-center gap-2 rounded-full bg-[#d7145b] px-4 py-3 text-sm font-bold text-white shadow-[0_12px_28px_-8px_rgba(215,20,91,0.45)] transition-transform hover:-translate-y-0.5"
             >

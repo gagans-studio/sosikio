@@ -59,7 +59,7 @@ export async function POST(request: Request) {
       subject = `【HR LP 資料請求】${company || ''} ${name}様より`
       const interestList = Array.isArray(interests) && interests.length > 0 ? interests.join(', ') : '（未選択）'
       text = `
-        probe Thinking OS LP（/hr）から資料請求のお申し込みがありました。
+        probe Thinking OS LP（/probe）から資料請求のお申し込みがありました。
 
         ■会社名: ${company}
         ■お名前: ${name}
