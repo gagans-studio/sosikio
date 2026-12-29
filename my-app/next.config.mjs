@@ -8,6 +8,10 @@ const nextConfig = {
       { protocol: 'https', hostname: 'images.unsplash.com' }, // Wikipedia/Commons
     ],
   },
+  // /hr は /probe に統合した（旧 /probe の内容は src/app/_legacy-probe に退避）
+  async redirects() {
+    return [{ source: '/hr', destination: '/probe', permanent: false }]
+  },
   // Your Next.js config here
   webpack: (webpackConfig) => {
     webpackConfig.resolve.extensionAlias = {

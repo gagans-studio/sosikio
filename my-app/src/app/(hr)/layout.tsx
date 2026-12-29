@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     'マネジメント支援',
   ],
   alternates: {
-    canonical: 'https://www.sosikio.jp/hr',
+    canonical: 'https://www.sosikio.jp/probe',
   },
   robots: {
     index: true,
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
-    url: 'https://www.sosikio.jp/hr',
+    url: 'https://www.sosikio.jp/probe',
     siteName: 'SOSIKIO',
     locale: 'ja_JP',
     type: 'website',

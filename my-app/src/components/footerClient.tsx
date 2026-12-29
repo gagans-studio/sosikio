@@ -95,14 +95,6 @@ export function FooterClient({ products }: Props) {
                   Probe
                 </button>
               </li>
-              <li>
-                <button
-                  onClick={() => handleClick('/hr')}
-                  className="text-gray-400 hover:text-white transition"
-                >
-                  Thinking OS
-                </button>
-              </li>
             </ul>
           </div>
 

@@ -8,8 +8,8 @@ import sharp from 'sharp'
 
 const ROOT = path.resolve('public/hr/probe')
 const OUT_PUBLIC = path.resolve('public/hr/og.png')
-const OUT_OG = path.resolve('src/app/(hr)/hr/opengraph-image.png')
-const OUT_TW = path.resolve('src/app/(hr)/hr/twitter-image.png')
+const OUT_OG = path.resolve('src/app/(hr)/probe/opengraph-image.png')
+const OUT_TW = path.resolve('src/app/(hr)/probe/twitter-image.png')
 
 const W = 1200
 const H = 630

@@ -10,7 +10,6 @@ const SERVICE_LINKS = [
   { label: 'インタビュー', href: '#interview' },
   { label: '期待される効果', href: '#outcome' },
   { label: 'FAQ', href: '#faq' },
-  { label: 'Probe クラウド', href: '/probe' },
 ] as const
 
 const COMPANY_LINKS = [
