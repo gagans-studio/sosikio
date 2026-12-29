@@ -36,8 +36,8 @@ export function StickyCTA() {
     >
       <div className="hr-container flex items-center gap-4 py-3">
         <div className="min-w-0 flex-1">
-          <p className="truncate text-[13px] font-bold text-hr-ink">サービス概要資料（無料）</p>
-          <p className="truncate text-[11px] text-hr-muted">解析項目・レポート見本・費用感を収録</p>
+          <p className="truncate text-[13px] font-bold text-hr-ink">実証フェーズ概要資料</p>
+          <p className="truncate text-[11px] text-hr-muted">解析項目・レポート見本・実証の進め方を収録</p>
         </div>
         <a
           href="#lead-form"

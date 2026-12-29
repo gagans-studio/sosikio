@@ -8,7 +8,7 @@ const headerData = [
   { title: 'サービス O シル', url: '#products', special: false },
   { title: 'SOSIKIO O シル', url: '/philosophy', special: false },
   { title: '事例 O ミル', url: '/articles', special: false },
-  { title: 'お問い合わせ / 資料請求', url: '#contact', special: true },
+  { title: 'お問い合わせ / 実証参加', url: '#contact', special: true },
 ]
 
 export const HeaderClient = () => {

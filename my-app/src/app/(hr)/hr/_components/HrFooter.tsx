@@ -8,7 +8,7 @@ const SERVICE_LINKS = [
   { label: 'レポート画面', href: '#dashboard' },
   { label: 'Thinking OS', href: '#thinking-os' },
   { label: 'インタビュー', href: '#interview' },
-  { label: '導入効果', href: '#outcome' },
+  { label: '期待される効果', href: '#outcome' },
   { label: 'FAQ', href: '#faq' },
   { label: 'Probe クラウド', href: '/probe' },
 ] as const
@@ -104,7 +104,7 @@ export function HrFooter() {
                   }
                   className="text-[13px] text-hr-muted underline-offset-4 transition-colors hover:text-hr-ink hover:underline"
                 >
-                  資料請求・デモのご依頼
+                  実証参加のご相談
                 </button>
               </li>
               <li>

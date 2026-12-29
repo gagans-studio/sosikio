@@ -8,8 +8,8 @@ const INTERESTS = [
   'probe ダッシュボード',
   'Thinking OS（標準人格）',
   '自社人格の開発',
-  '費用・プランを知りたい',
-  'デモを見たい',
+  '実証の進め方を知りたい',
+  '実証の内容を見たい',
   'その他',
 ] as const
 
@@ -214,11 +214,11 @@ export function LeadForm() {
         className="hr-btn hr-btn-primary mt-9 w-full disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:px-12"
       >
         {status === 'sending' && <Loader2 size={16} className="animate-spin" aria-hidden />}
-        {status === 'sending' ? '送信中…' : '資料を請求する'}
+        {status === 'sending' ? '送信中…' : '実証への参加を相談する'}
       </button>
 
       <p className="mt-6 text-[12px] leading-6 text-hr-faint">
-        いただいた情報は、資料送付とご連絡のみに使用します。
+        いただいた情報は、ご連絡のみに使用します。
       </p>
     </form>
   )

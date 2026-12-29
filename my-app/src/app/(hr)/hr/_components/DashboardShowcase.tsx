@@ -147,7 +147,7 @@ export function DashboardShowcase() {
               ※ 表示イメージです。氏名・数値はすべて架空のものです。
             </p>
             <a href="#lead-form" className="hr-btn hr-btn-primary shrink-0">
-              資料を請求する（無料）
+              実証への参加を相談する
               <ArrowRight size={16} strokeWidth={2} aria-hidden />
             </a>
           </div>

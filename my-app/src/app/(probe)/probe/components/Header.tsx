@@ -10,7 +10,7 @@ export default function Header() {
   const menuLinks = [
     { name: 'Top', href: '#' },
     { name: 'プロセス', href: '#process' },
-    { name: '導入事例', href: '#story' },
+    { name: 'ストーリー', href: '#story' },
     { name: '機能', href: '#features' },
     { name: 'お問い合わせ', href: '#contact' },
   ]
@@ -84,7 +84,7 @@ export default function Header() {
                         href="https://main.dr5lrenz9l9vu.amplifyapp.com/trial/register"
                         className="flex items-center gap-3 text-nowrap"
                       >
-                        無料トライアル{' '}
+                        実証に参加{' '}
                         <ArrowRight className="w-6 h-6 md:w-8 md:h-8 group-hover:translate-x-2 transition-transform" />
                       </a>
                     </span>

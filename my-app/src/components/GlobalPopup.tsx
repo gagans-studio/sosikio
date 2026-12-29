@@ -122,7 +122,7 @@ export function GlobalPopup() {
                   <ArrowRight size={18} strokeWidth={2} aria-hidden />
                 </Link>
                 <p className="mt-3 text-center text-xs text-slate-400">
-                  専用機材は不要です。ページ内から資料請求もできます。
+                  専用機材は不要です。ページ内から実証参加のご相談もできます。
                 </p>
               </div>
             </motion.div>

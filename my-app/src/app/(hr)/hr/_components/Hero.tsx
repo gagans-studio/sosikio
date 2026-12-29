@@ -3,7 +3,7 @@ import Image from 'next/image'
 import { ArrowRight, Check } from 'lucide-react'
 import { Reveal } from './Reveal'
 
-/* 初見の人に効くのは内部仕様の数ではなく、導入のハードルの低さ */
+/* 初見の人に効くのは内部仕様の数ではなく、参加のハードルの低さ */
 const META = [
   { label: '必 要 な も の', value: '録音', unit: 'データのみ' },
   { label: '専 用 機 材', value: '不要', unit: '' },
@@ -94,7 +94,7 @@ export function Hero() {
           <Reveal delay={0.14}>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href="#lead-form" className="hr-btn hr-btn-primary">
-                資料を請求する（無料）
+                実証への参加を相談する
                 <ArrowRight size={16} strokeWidth={2} aria-hidden />
               </a>
               <a href="#dashboard" className="hr-btn hr-btn-ghost">

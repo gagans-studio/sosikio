@@ -70,7 +70,7 @@ export default function Process() {
           <span className="text-base md:text-[1.3rem] font-black leading-[1.15] text-center relative z-10">
             まずは簡単
             <br />
-            トライアル
+            実証参加
           </span>
         </button>
       </motion.div>

@@ -29,7 +29,7 @@ export function ContactTrialSection({ products }: Props) {
             id="contact-trial-heading"
             className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight"
           >
-            お問い合わせ & 資料請求
+            お問い合わせ & 実証参加
           </h2>
           <p className="mt-3 text-gray-600">
             どんなご相談でも承っております。
@@ -48,7 +48,7 @@ export function ContactTrialSection({ products }: Props) {
                 </span>
                 <h3 className="mt-2 text-xl sm:text-2xl font-bold">まずは情報交換から</h3>
                 <p className="mt-1 text-sm text-gray-600">
-                  サービス概要や導入可否、費用感などお気軽に。
+                  実証フェーズの内容や参加方法など、お気軽に。
                 </p>
               </div>
               <ContactForm />
@@ -59,7 +59,7 @@ export function ContactTrialSection({ products }: Props) {
             <div className="p-6 sm:p-8">
               <div className="mb-4">
                 <span className="inline-flex items-center px-2 py-1 text-xs font-semibold rounded-full bg-black text-white">
-                  資料請求
+                  実証参加
                 </span>
                 <h3 className="mt-2 text-xl sm:text-2xl font-bold">100秒サーベイから試す</h3>
                 <span className="mt-1 text-sm text-gray-600 flex flex-row items-center">

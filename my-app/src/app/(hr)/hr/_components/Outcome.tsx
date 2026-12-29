@@ -93,9 +93,9 @@ export function Outcome() {
 
         <Reveal>
           <div className="mt-10 flex flex-col gap-4 border-t border-hr-rule-strong pt-8 sm:flex-row sm:items-center sm:justify-between">
-            <p className="hr-heading text-hr-ink">導入スケジュールと費用感は、資料でご確認ください。</p>
+            <p className="hr-heading text-hr-ink">実証のスケジュールと参加条件は、お問い合わせください。</p>
             <a href="#lead-form" className="hr-btn hr-btn-primary shrink-0">
-              資料を請求する（無料）
+              実証への参加を相談する
               <ArrowRight size={16} strokeWidth={2} aria-hidden />
             </a>
           </div>

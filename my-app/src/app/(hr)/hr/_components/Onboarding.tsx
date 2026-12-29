@@ -33,7 +33,7 @@ export function Onboarding() {
           no="05"
           eyebrow="Onboarding"
           id="onboarding-title"
-          title="導入の流れ"
+          title="実証の流れ"
           accent={{ src: '/hr/probe/accent-pen.webp' }}
           lead="新しい会議体は不要です。いまある定例の録音から始められます。"
         />
@@ -68,10 +68,10 @@ export function Onboarding() {
           </dl>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-[13px] leading-7 text-hr-muted">
-              費用は対象セッション数によります。まずは概算をご提示します。
+              現在は実証フェーズです。参加条件は、対象セッション数などに応じて個別にご相談します。
             </p>
             <a href="#lead-form" className="hr-btn hr-btn-primary shrink-0">
-              資料を請求する（無料）
+              実証への参加を相談する
               <ArrowRight size={16} strokeWidth={2} aria-hidden />
             </a>
           </div>

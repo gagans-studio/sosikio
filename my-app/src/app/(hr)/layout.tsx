@@ -3,6 +3,7 @@ import '../(frontend)/styles.css'
 import './hr.css'
 import type { Metadata, Viewport } from 'next'
 import { Instrument_Serif, Shippori_Mincho_B1, Inter, Noto_Sans_JP, Geist_Mono } from 'next/font/google'
+import { PocNotice } from '@/components/PocNotice'
 import { AnalyticsScripts } from '@/components/AnalyticsScripts'
 import { AnalyticsTracker } from '@/components/AnalyticsTracker'
 
@@ -117,6 +118,7 @@ export default function HrLayout({ children }: { children: React.ReactNode }) {
           <AnalyticsTracker />
         </Suspense>
         {children}
+        <PocNotice lift />
       </body>
     </html>
   )

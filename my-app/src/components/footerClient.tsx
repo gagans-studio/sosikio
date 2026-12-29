@@ -131,7 +131,7 @@ export function FooterClient({ products }: Props) {
                   onClick={() => handleClick('#contact')}
                   className="hover:text-white transition"
                 >
-                  お問い合わせ / 資料請求
+                  お問い合わせ / 実証参加
                 </button>
               </li>
             </ul>

@@ -3,6 +3,7 @@ import './styles.css'
 import { Footer } from '@/components/footer'
 import { Header } from '@/components/header'
 import { GlobalPopup } from '@/components/GlobalPopup'
+import { PocNotice } from '@/components/PocNotice'
 import { AnalyticsScripts } from '@/components/AnalyticsScripts'
 import { AnalyticsTracker } from '@/components/AnalyticsTracker'
 import type { Metadata } from 'next'
@@ -82,6 +83,7 @@ export default function RootLayout(props: { children: React.ReactNode }) {
         <Header />
         <main>{children}</main>
         <Footer />
+        <PocNotice />
       </body>
     </html>
   )

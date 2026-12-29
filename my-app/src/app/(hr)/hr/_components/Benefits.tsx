@@ -51,7 +51,7 @@ export function Benefits() {
           id="benefits-title"
           title="probe が解決する、4つの領域"
           accent={{ src: '/hr/probe/accent-plant.webp' }}
-          lead={<>導入前後で、実務がどう変わるかを対比で示します。</>}
+          lead={<>活用前後で、実務がどう変わるかを対比で示します。</>}
         />
 
         <ol className="mt-12 grid gap-px bg-hr-rule sm:grid-cols-2 lg:mt-16">
