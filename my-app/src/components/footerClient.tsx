@@ -112,14 +112,6 @@ export function FooterClient({ products }: Props) {
             <ul className="space-y-2 text-sm">
               <li>
                 <button
-                  onClick={() => handleClick('/philosophy#boonist')}
-                  className="hover:text-white transition"
-                >
-                  Member一覧
-                </button>
-              </li>
-              <li>
-                <button
                   onClick={() => handleClick('/philosophy#history')}
                   className="hover:text-white transition"
                 >
