@@ -28,9 +28,9 @@ export function ThinkingOs() {
             ※ 掲載は著者レビュー前（draft）の版です。実測値は表示イメージです。自社の熟練者を人格として追加構築することもできます。
           </p>
           <div className="mt-8 flex flex-col gap-4 border-t border-hr-rule-strong pt-8 sm:flex-row sm:items-center sm:justify-between">
-            <p className="hr-heading text-hr-ink">レポート見本と人格の詳細は、資料にまとめています。</p>
+            <p className="hr-heading text-hr-ink">レポート見本と人格の詳細は、概要資料にまとめています。</p>
             <a href="#lead-form" className="hr-btn hr-btn-primary shrink-0">
-              資料を請求する（無料）
+              実証への参加を相談する
               <ArrowRight size={16} strokeWidth={2} aria-hidden />
             </a>
           </div>

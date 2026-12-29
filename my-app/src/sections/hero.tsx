@@ -620,7 +620,7 @@ export const HeroSection = ({
               className="inline-flex items-center justify-center bg-[#d81e5c] text-lg text-white font-zenKakuGothicNew font-bold py-3 px-8 rounded-lg shadow-lg hover:opacity-80 transition duration-300"
             >
               <FileText className="mr-2 w-5 h-5" />
-              今すぐ資料請求する
+              実証への参加を相談する
             </a>
           </div>
         </div>

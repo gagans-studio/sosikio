@@ -9,7 +9,7 @@ const NAV_ITEMS = [
   { label: 'レポート', href: '#dashboard' },
   { label: 'Thinking OS', href: '#thinking-os' },
   { label: '動画', href: '#interview' },
-  { label: '導入効果', href: '#outcome' },
+  { label: '期待される効果', href: '#outcome' },
   { label: 'FAQ', href: '#faq' },
 ] as const
 
@@ -101,7 +101,7 @@ export function HrHeader() {
             </a>
           ))}
           <button type="button" onClick={scrollToLeadForm} className="hr-btn hr-btn-primary !py-2.5">
-            資料を請求する
+            実証に参加する
           </button>
         </nav>
 
@@ -151,7 +151,7 @@ export function HrHeader() {
                 }}
                 className="hr-btn hr-btn-primary w-full"
               >
-                資料を請求する
+                実証に参加する
               </button>
             </li>
           </ul>

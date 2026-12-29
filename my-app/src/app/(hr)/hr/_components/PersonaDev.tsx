@@ -147,7 +147,7 @@ export function PersonaDev() {
           </div>
         </Reveal>
 
-        {/* 体制と費用。ここまで書くと検討が前に進む */}
+        {/* 体制と参加条件。ここまで書くと検討が前に進む */}
         <Reveal>
           <div className="mt-14 grid gap-px border border-hr-rule bg-hr-rule lg:mt-20 lg:grid-cols-3">
             <div className="bg-hr-raised p-7 lg:p-8">
@@ -165,10 +165,10 @@ export function PersonaDev() {
               </p>
             </div>
             <div className="bg-hr-raised p-7 lg:p-8">
-              <p className="hr-label">費 用</p>
-              <p className="mt-3 text-[15px] font-bold text-hr-ink">個別見積もり</p>
+              <p className="hr-label">参 加 条 件</p>
+              <p className="mt-3 text-[15px] font-bold text-hr-ink">個別にご相談</p>
               <p className="mt-2 text-[13px] leading-7 text-hr-muted">
-                対象人数と学習範囲により変動します。まずは概算をご提示します。
+                現在は実証フェーズです。対象人数と学習範囲に応じて、個別に決めます。
               </p>
             </div>
           </div>

@@ -215,7 +215,7 @@ export function TrialForm({ products }: Props) {
             disabled={submitting}
             className="inline-flex items-center justify-center rounded-md bg-black px-5 py-2.5 text-white font-semibold hover:bg-black/85 disabled:opacity-60"
           >
-            {submitting ? '送信中…' : '資料請求を申し込む'}
+            {submitting ? '送信中…' : '実証への参加を申し込む'}
           </button>
         )}
 

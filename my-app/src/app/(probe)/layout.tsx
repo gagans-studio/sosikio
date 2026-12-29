@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { AnalyticsScripts } from '@/components/AnalyticsScripts'
 import { AnalyticsTracker } from '@/components/AnalyticsTracker'
+import { PocNotice } from '@/components/PocNotice'
 import Header from './probe/components/Header'
 
 export const metadata: Metadata = {
@@ -98,6 +99,7 @@ export default function ProbeLayout({ children }: { children: React.ReactNode })
         {/* <ProbeHeader /> */}
         <Header />
         <main className="grow">{children}</main>
+        <PocNotice />
         <ProbeFooter />
       </body>
     </html>

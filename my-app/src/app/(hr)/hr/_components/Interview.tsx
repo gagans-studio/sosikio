@@ -44,7 +44,7 @@ export function Interview() {
           <div className="mt-10 flex flex-col gap-4 border-t border-hr-rule-strong pt-8 sm:flex-row sm:items-center sm:justify-between">
             <p className="hr-heading text-hr-ink">資料では、解析項目とレポート見本も確認できます。</p>
             <a href="#lead-form" className="hr-btn hr-btn-primary shrink-0">
-              資料を請求する（無料）
+              実証への参加を相談する
               <ArrowRight size={16} strokeWidth={2} aria-hidden />
             </a>
           </div>

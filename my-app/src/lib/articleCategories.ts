@@ -4,7 +4,7 @@
 export const ARTICLE_CATEGORIES = [
   { label: 'コラム', value: 'column' },
   { label: 'イベント', value: 'exhibition' },
-  { label: 'リリース', value: 'product_info' },
+  { label: '製品情報', value: 'product_info' },
   { label: 'お知らせ', value: 'notice' },
   { label: 'メディア', value: 'media' },
 ] as const

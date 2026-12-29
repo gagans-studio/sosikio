@@ -17,10 +17,10 @@ export function ClosingCTA() {
               <span lang="en">Contact</span>
             </p>
             <h2 id="contact-title" className="hr-title mx-auto mt-5 max-w-[24em] text-hr-ink">
-              資料請求・デモのお申し込み
+              実証への参加のご相談
             </h2>
             <p className="mx-auto mt-5 max-w-[30em] text-[15px] leading-8 text-hr-muted">
-              サービス概要資料（PDF）をお送りします。デモをご希望の場合は、備考欄にその旨をご記入ください。
+              現在は実証フェーズです。概要資料（PDF）をお送りし、実証の進め方をご案内します。
             </p>
             <p className="mx-auto mt-4 text-[12px] text-hr-faint">
               担当より2営業日以内にご連絡します。ご記入いただいた情報は本件のご連絡以外に使用しません。

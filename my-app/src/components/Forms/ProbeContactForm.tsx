@@ -146,7 +146,7 @@ export function ProbeContactForm() {
           value={state.message}
           onChange={onChange('message')}
           className={`${inputClass} min-h-[160px] resize-y`}
-          placeholder="ご利用コードのご購入希望数やトラブルの状況、その他気になっている点をご記入ください。"
+          placeholder="ご利用コードのご希望やトラブルの状況、その他気になっている点をご記入ください。"
           required
           disabled={done === 'ok'}
         />
