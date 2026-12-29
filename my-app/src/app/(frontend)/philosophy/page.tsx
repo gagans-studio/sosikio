@@ -1,6 +1,6 @@
 // src/app/(frontend)/philosophy/page.tsx
 import { Suspense } from 'react'
-import { getVisionAndRep, getStaff, getTimeline, getRelatedCompany } from '@/lib/philosophy'
+import { getVisionAndRep, getTimeline, getRelatedCompany } from '@/lib/philosophy'
 import PhilosophyPageClient from './page.client'
 import { getPayload } from 'payload'
 import configPromise from '@payload-config'
@@ -16,9 +16,8 @@ export default async function PhilosophyPage() {
   // ① getPayloadの初期化を Promise として定義し、他のデータ取得と同時に開始
   const payloadPromise = getPayload({ config: configPromise })
 
-  const [visionAndRep, staffs, timeline, company, payload] = await Promise.all([
+  const [visionAndRep, timeline, company, payload] = await Promise.all([
     getVisionAndRep(), // { vision, representative } を返す想定
-    getStaff(), // Staff[] を返す想定
     getTimeline(), // Timeline[] を返す想定
     getRelatedCompany(), // RelatedCompany を返す想定
     payloadPromise, // getPayload の完了を待つ
@@ -39,7 +38,6 @@ export default async function PhilosophyPage() {
     <Suspense fallback={<p className="px-5 py-16 text-sm  text-ws-primary/70">読み込み中…</p>}>
       <PhilosophyPageClient
         vision={visionAndRep?.vision ?? null}
-        staffs={staffs ?? []}
         timeline={timeline ?? []}
         company={company ?? null}
         keywords={keywords}
